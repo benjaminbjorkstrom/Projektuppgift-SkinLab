@@ -1,0 +1,35 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap');
+
+/* Färger */
+:root {
+    --color-background: #F5F1EA;
+    --color-secondary: #EAE3D8;
+    --color-white: #FFFFFF;
+    --color-text: #38332E;
+    --color-text-secondary: #777064;
+    --color-accent: #929784;
+    --color-border: #DDD5C9;
+    --color-contrast: #675B50;
+
+    /* Typsnitt */
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'DM Sans', sans-serif;
+}
+
+/* Grundinställningar */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-body);
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    font-weight: 400;
+}
