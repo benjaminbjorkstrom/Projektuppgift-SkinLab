@@ -421,3 +421,31 @@ h1, h2, h3 {
     padding-top: 15px;
     margin: 0;
 }
+
+.products-page {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 40px 5% 70px;
+}
+
+.products-page h1 {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 400;
+    color: var(--color-text);
+    margin: 0 0 35px;
+}
+
+.products-page .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 25px;
+    row-gap: 40px;
+}
+
+.products-page .product-card h2 {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0;
+}
