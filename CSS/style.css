@@ -319,3 +319,46 @@ h1, h2, h3 {
     height: 100%;
     object-fit: cover;
 }
+
+.introduction {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    width: 100%;
+    padding: 30px 5%;
+    background-color: var(--color-secondary);
+}
+
+.introduction-text {
+    flex: 1;
+}
+
+.introduction-text h2 {
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    font-weight: 400;
+    margin: 0 0 8px;
+}
+
+.introduction-text p {
+    font-size: 0.85rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.introduction .button {
+    flex-shrink: 0;
+    display: inline-block;
+    padding: 12px 18px;
+    background-color: var(--color-text);
+    color: var(--color-white);
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.introduction .button:hover {
+    background-color: var(--color-contrast);
+}
