@@ -33,3 +33,53 @@ h1, h2, h3 {
     font-family: var(--font-heading);
     font-weight: 400;
 }
+
+.announcement-bar {
+    background-color: var(--color-secondary);
+    text-align: center;
+    padding: 10 px 20px;
+    font-size: 0.875rem;
+}
+
+.announcement-bar p {
+    margin: 0;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 5%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.logo img {
+    width: 100px;
+    height: auto;
+    display: block;
+}
+
+.header-container nav ul {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.header-container nav a {
+    color: var(--color-text);
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.2s ease;
+}
+
+.header-container nav a:hover {
+    color: var(--color-accent);
+}
+
+.header-container nav a[aria-current="page"] {
+    font-weight: 700;
+}
