@@ -770,3 +770,112 @@ h1, h2, h3 {
 .cart-items h2 {
     margin-bottom: 20px;
 }
+
+/* Om oss – introduktion */
+
+.about-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+    width: 90%;
+    max-width: 1296px;
+    margin: 40px auto;
+    padding: 40px;
+    background-color: var(--color-secondary);
+    border-radius: 8px;
+}
+
+.about-hero-content {
+    max-width: 550px;
+    padding: 20px;
+}
+
+.about-label {
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    color: var(--color-text-secondary);
+    margin-bottom: 20px;
+}
+
+.about-hero-content h1 {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    font-weight: 400;
+    color: var(--color-text);
+    margin: 0 0 25px;
+}
+
+.about-hero-content > p:not(.about-label) {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--color-text);
+    margin-bottom: 18px;
+}
+
+.about-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 22px;
+    margin-top: 15px;
+    background-color: var(--color-text);
+    color: var(--color-white);
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.about-button:hover {
+    background-color: var(--color-contrast);
+}
+
+.about-hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.about-hero-image img {
+    display: block;
+    width: 40%;
+    max-width: 230px;
+    height: auto;
+    object-fit: contain;
+}
+.about-information {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 20px 5% 70px;
+}
+
+.about-card {
+    background-color: var(--color-secondary);
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.about-card h2 {
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: var(--color-text);
+    margin: 0 0 15px;
+}
+
+.about-card p {
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    line-height: 1.7;
+    color: var(--color-text);
+    margin: 0 0 12px;
+}
+
+.about-card p:last-child {
+    margin-bottom: 0;
+}
