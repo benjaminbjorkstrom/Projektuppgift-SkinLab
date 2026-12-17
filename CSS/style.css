@@ -365,8 +365,8 @@ h1, h2, h3 {
 
 .footer {
     width: 100%;
-    background-color: var(#FFFFFF)
-    padding 30px 5% 15px;
+    background-color: var(--color-background);
+    padding: 30px 5% 15px;
 }
 
 .footer-container {
@@ -975,7 +975,7 @@ h1, h2, h3 {
     position: relative;
     z-index: 2;
     max-width: 100%;
-    padding-bottom: 0 5% 20px;
+    padding: 0 5% 20px;
     margin-top: -5px;
 }
 
