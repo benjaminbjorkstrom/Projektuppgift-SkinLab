@@ -913,7 +913,7 @@ h3 {
 .about-card h2 {
     font-family: var(--font-body);
     font-size: 1.4rem;
-    font-weight: 400;
+    font-weight: 700;
     color: var(--color-text);
     margin: 0 0 15px;
 }
@@ -1048,15 +1048,15 @@ h3 {
     font-size: 0.8rem;
 }
 
-    .categories {
-        grid-template-columns: 1fr;
-        gap: 12px;
-        padding: 20px 5%;
-    }
+.categories {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 20px 5%;
+}
 
-    .category-card {
-        height: 110px;
-    }
+.category-card {
+    height: 110px;
+}
 
     .category-text {
         padding: 15px;
