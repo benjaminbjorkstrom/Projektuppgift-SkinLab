@@ -35,6 +35,60 @@ h1, h2, h3 {
 }
 
 
+/* Grundläggande typografi */
+
+/* Brödtext */
+body,
+p,
+a,
+button,
+input,
+textarea,
+select {
+    font-family: var(--font-body);
+}
+
+/* Rubriker */
+h1,
+h2,
+h3 {
+    font-family: var(--font-heading);
+    font-weight: 400;
+}
+
+/* Navigation */
+.navigation a,
+.footer-navigation a {
+    font-family: var(--font-body);
+    font-weight: 500;
+}
+
+/* Knappar */
+.button,
+.about-button,
+.checkout-button,
+.product-information .button {
+    font-family: var(--font-body);
+    font-weight: 600;
+}
+
+/* Priser */
+.price,
+.summary-total {
+    font-family: var(--font-body);
+}
+
+/* Produktnamn och informationsrubriker */
+.product-card h3,
+.products-page .product-card h2,
+.product-description h2,
+.cart-items h2,
+.cart-summary h2,
+.cart-item-info h3,
+.about-card h2 {
+    font-family: var(--font-body);
+}
+
 /* Header */
 
 .header {
@@ -79,6 +133,8 @@ h1, h2, h3 {
     text-decoration: none;
     font-size: 1rem;
     transition: color 0.2s ease;
+    font-family: var(--font-body);
+    font-weight: 500;
 }
 
 .navigation a:hover {
@@ -106,16 +162,15 @@ h1, h2, h3 {
     margin-bottom: 25px;
 }
 
+.hero-text .eyebrow {
+    font-family: var(--font-body);
+    font-weight: 700;
+}
+
 .hero-text p:not(.eyebrow) {
     font-size: 1.05rem;
     line-height: 1.6;
     margin-bottom: 30px;
-}
-
-.hero-image {
-    width: 100%;
-    height: 520px;
-
 }
 
 .hero-image img {
@@ -144,13 +199,6 @@ h1, h2, h3 {
     z-index: 1;
 }
 
-.hero-image img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
 .hero-text .button {
     display: inline-block;
     background-color: var(--color-text);
@@ -160,6 +208,8 @@ h1, h2, h3 {
     border-radius: 6px;
     font-size: 0.9rem;
     transition: background-color 0.2s ease;
+    font-family: var(--font-body);
+    font-weight: 600;
 }
 
 .hero-text .button:hover {
@@ -861,7 +911,7 @@ h1, h2, h3 {
 }
 
 .about-card h2 {
-    font-family: var(--font-heading);
+    font-family: var(--font-body);
     font-size: 1.4rem;
     font-weight: 400;
     color: var(--color-text);
@@ -961,13 +1011,6 @@ h1, h2, h3 {
         transparent 35%,
         var(--color-background) 100%
     );
-}
-
-.hero-text {
-    position: relative;
-    z-index: 2;
-    max-width: 100%;
-    padding: 0 5% 20px;
 }
 
 
